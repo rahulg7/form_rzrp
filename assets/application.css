@@ -1,0 +1,74 @@
+.cva-application-form,
+.cva-status-form {
+    max-width: 720px;
+    margin: 1.5rem auto;
+}
+
+.cva-field {
+    display: block;
+    margin: 0 0 1rem;
+}
+
+.cva-field > span {
+    display: block;
+    margin-bottom: .35rem;
+    font-weight: 600;
+}
+
+.cva-field input:not([type="checkbox"]):not([type="file"]),
+.cva-field select,
+.cva-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 2.75rem;
+    padding: .6rem;
+}
+
+.cva-field textarea {
+    min-height: 7rem;
+}
+
+.cva-field small {
+    display: block;
+    margin-top: .25rem;
+}
+
+.cva-application-form button,
+.cva-status-form button {
+    margin: .35rem .5rem .35rem 0;
+    padding: .7rem 1rem;
+    cursor: pointer;
+}
+
+.cva-application-form button:disabled,
+.cva-status-form button:disabled {
+    cursor: wait;
+    opacity: .65;
+}
+
+.cva-message {
+    margin: 1rem 0;
+}
+
+.cva-message.is-error {
+    color: #a00;
+}
+
+.cva-message.is-success {
+    color: #174a3b;
+}
+
+.cva-result dl {
+    display: grid;
+    grid-template-columns: minmax(9rem, 1fr) 2fr;
+    gap: .5rem 1rem;
+}
+
+.cva-result dt {
+    font-weight: 600;
+}
+
+.cva-result dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
