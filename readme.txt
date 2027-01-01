@@ -1,5 +1,5 @@
 === Custom Form RZR Application ===
-Contributors: crownimmigration
+Contributors: youtotech
 Tags: visa, applications, razorpay, forms
 Requires at least: 6.0
 Requires PHP: 7.4
