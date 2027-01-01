@@ -5,7 +5,8 @@
  * Version: 1.0.4
  * Requires at least: 6.0
  * Requires PHP: 7.4
- * Author: Crown Immigration
+ * Author: YOUTOTECH
+ * Author URI:  https://www.youtotech.com
  * Text Domain: custom-form-rzr-application
  */
 
